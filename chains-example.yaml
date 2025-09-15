@@ -1,0 +1,65 @@
+- name: Ethereum Sepolia
+  id: ethereum-sepolia
+  driver: ethereum
+  rpc_url: https://ethereum-sepolia-rpc.publicnode.com
+  withdrawal_fee: 100000000000000
+  withdrawal_recipient: 0x09786Dae748364F2C326ac8F241B22ac00Caf07A
+  withdrawal_enabled: true
+  tokens:
+    - symbol: USDC
+      address: 0x94a9D9AC8a22534E3FaCa9F4e7F2E2cf85d5E4C8
+      decimals: 6
+
+- name: Polygon PoS
+  id: polygon-pos
+  driver: ethereum
+  rpc_url: https://polygon-bor-rpc.publicnode.com
+  withdrawal_fee: 50000000000000000 # 0.05 MATIC
+  withdrawal_recipient: 0x09786Dae748364F2C326ac8F241B22ac00Caf07A
+  withdrawal_enabled: true
+  tokens:
+    - symbol: DAI
+      address: 0x8f3cf7ad23cd3cadbd9735aff958023239c6a063
+      decimals: 18
+    - symbol: USDC.e
+      address: 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174
+      decimals: 6
+    - symbol: USDC
+      address: 0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359
+      decimals: 6
+
+- name: Binance Smart Chain
+  id: bsc
+  driver: ethereum
+  rpc_url: https://bsc-dataseed.binance.org/
+  withdrawal_fee: 10000000000000 # 0.00001 BNB
+  withdrawal_recipient: 0x09786Dae748364F2C326ac8F241B22ac00Caf07A
+  withdrawal_enabled: true
+  tokens:
+    - symbol: DAI
+      address: 0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3
+      decimals: 18
+    - symbol: USDC
+      address: 0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d
+      decimals: 18
+    - symbol: USDT
+      address: 0x55d398326f99059fF775485246999027B3197955
+      decimals: 18
+
+- name: Ethereum
+  id: ethereum-mainnet
+  driver: ethereum
+  rpc_url: https://eth.llamarpc.com
+  withdrawal_fee: 40000000000000 # 0.00004 ETH
+  withdrawal_recipient: 0x09786Dae748364F2C326ac8F241B22ac00Caf07A
+  withdrawal_enabled: true
+  tokens:
+    - symbol: DAI
+      address: 0x6B175474E89094C44Da98b954EedeAC495271d0F
+      decimals: 18
+    - symbol: USDC
+      address: 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+      decimals: 6
+    - symbol: USDT
+      address: 0xdAC17F958D2ee523a2206206994597C13D831ec7
+      decimals: 6
